@@ -1,6 +1,7 @@
 package zoologicoo;
 
 import zoologico.animales.*;
+import zoologico.trabajadores.*;
 
 public class Aplicacion {
 
@@ -18,6 +19,11 @@ public class Aplicacion {
 		System.out.println();
 		Congrio unCongrio=new Congrio("negra","Marcos");
 		unCongrio.respira();
+		
+		Empleados unEmpleado=new Empleados("Pepito");
+		unEmpleado=new Limpiador("Luis");
+		Cuidador unCuidador=new Cuidador("Angel");
+		unCuidador.alimentar(unDelfin);
 	}
 	
 	public static void main(String[] args) {
